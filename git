@@ -1,0 +1,13 @@
+.gitignore
+# Heavy media files
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Rendered frames and Python cache
+frames/
+output/
+__pycache__/
+*.pyc
+.venv/
